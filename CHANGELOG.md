@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30
+
+Weekly data refresh. **No model inputs changed, so no scenario was re-run and the headline is unchanged** (v8 radio-or-better median 73.5; baseline 1.03e-4; stone-age-or-greater 2.43e4).
+- NASA Exoplanet Archive `pscomppars` re-pulled 30 Nov 2026: 6,473 confirmed planets (was 6,464 at the 9 Nov pull; 6,451 on 2 Nov). `hz_archive.py`, `esi.py` and `superhab.py` re-run; HZ-rocky counts (23 conservative / 37 optimistic), the ESI lists and the superhabitable screen are unchanged (only `hz_counts.json` totals and discovery-method counts moved).
+- SETI: queue empty, no scan this week.
+- Literature check (astro-ph, JWST Rocky Worlds, SETI/Breakthrough Listen, archaeology, ancient DNA, extinction rates) found nothing applied this week. Noted as a candidate only: JWST Rocky Worlds DDT finds no substantial atmosphere on LTT 1445 A b (arXiv:2611.17300, preprint, Nov 2026), a possible 7th null for the `m_flares` bound (OAT effect of that feature was ~0 dex).
+- README rebuilt with `tools/build_readme.py`; MANIFEST rows for the two changed data files updated. Model by Nathan A. Meeks.
+
 ## 2026-11-09
 
 **v8 becomes the headline** (radio-or-better median **73.5**, was 32.2). Literature baseline **1.03e-4** (was 7.75e-5). Stone-age-or-greater median **2.43e4** (was 1.57e4). 10–90% radio-or-better: 0.073 – 4.08e4; P(<1) 0.222. Paired median shift vs v5: **+0.309 dex**. Details: [rigor/RIGOR_SUMMARY.md](rigor/RIGOR_SUMMARY.md) §11, [`rigor/v8.json`](rigor/v8.json), [`rigor/v8_audit_fixes.md`](rigor/v8_audit_fixes.md). Audit re-check: **PASS**.
