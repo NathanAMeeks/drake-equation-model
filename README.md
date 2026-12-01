@@ -6,17 +6,17 @@
 
 | | Nathan's headline (`nathan_headline_ocean_linked_v8`) | Literature baseline (`baseline_ocean_linked_v8`) |
 |---|---|---|
-| **Median radio-or-better civilizations now (radio + spacefaring), other than Earth — HEADLINE** | **73.5** | **1.03e-04** |
-| radio-or-better 10th–90th percentile | 0.0734 – 4.08e+04 | 8.17e-09 – 0.864 |
-| P(radio-or-better < 1) | 0.222 | 0.905 |
-| Median worlds with stone-age-or-greater tool users now (secondary) | 2.43e+04 | 0.0337 |
-| stone-age-or-greater 10th–90th percentile | 299 – 1.15e+06 | 1.44e-05 – 58.5 |
-| stone-age-or-greater mean; P(N < 1) | 8.93e+05; 0.001 | 2.28e+03; 0.718 |
-| Median tool-using species now | 5.36e+04 | 0.0743 |
-| Median worlds that ever had tool users (by now) | 5.25e+05 | 18.7 |
-| Largest host-type share of N (share of mean) | K dwarfs 79% | K dwarfs 83% |
-| Median nearest-neighbour distance at the median N | 378 ly | 2.27e+05 ly (N<1: no neighbour expected) |
-| Equal-cube side at the median N (disk ≈ 7.9e12 ly³) | 688 ly | 6.17e+04 ly |
+| **Median radio-or-better civilizations now (radio + spacefaring), other than Earth — HEADLINE** | **72.7** | **1.02e-04** |
+| radio-or-better 10th–90th percentile | 0.0726 – 4.05e+04 | 8.12e-09 – 0.855 |
+| P(radio-or-better < 1) | 0.223 | 0.905 |
+| Median worlds with stone-age-or-greater tool users now (secondary) | 2.4e+04 | 0.0331 |
+| stone-age-or-greater 10th–90th percentile | 295 – 1.13e+06 | 1.43e-05 – 57.7 |
+| stone-age-or-greater mean; P(N < 1) | 8.84e+05; 0.001 | 2.26e+03; 0.719 |
+| Median tool-using species now | 5.31e+04 | 0.0732 |
+| Median worlds that ever had tool users (by now) | 5.20e+05 | 18.3 |
+| Largest host-type share of N (share of mean) | K dwarfs 80% | K dwarfs 83% |
+| Median nearest-neighbour distance at the median N | 379 ly | 2.29e+05 ly (N<1: no neighbour expected) |
+| Equal-cube side at the median N (disk ≈ 7.9e12 ly³) | 691 ly | 6.21e+04 ly |
 
 ![All scenarios compared](results/comparison_scenarios.png)
 
@@ -34,16 +34,16 @@ Each type has its own star fraction (RECONS and Gaia-EDR3 10-pc censuses vs Krou
 
 | scenario | host type | median N now | 10th–90th pct | P(N<1) | share of mean N | median share [10th, 90th] | median N ever |
 |---|---|---|---|---|---|---|---|
-| nathan_headline_ocean_linked_v8 | M | **396** | 3.47 – 2.99e+04 | 0.053 | 4.9% | 1.8% [0.2, 13.8] | 7.29e+03 |
-| nathan_headline_ocean_linked_v8 | K | **1.81e+04** | 217 – 8.78e+05 | 0.002 | 79.3% | 81.1% [52.7, 94.3] | 3.22e+05 |
-| nathan_headline_ocean_linked_v8 | G | **2.98e+03** | 34.9 – 1.53e+05 | 0.010 | 15.7% | 13.4% [3.6, 39.5] | 1.27e+05 |
+| nathan_headline_ocean_linked_v8 | M | **338** | 3.02 – 2.46e+04 | 0.057 | 3.9% | 1.5% [0.2, 11.2] | 6.18e+03 |
+| nathan_headline_ocean_linked_v8 | K | **1.81e+04** | 217 – 8.78e+05 | 0.002 | 80.1% | 81.8% [53.9, 94.5] | 3.22e+05 |
+| nathan_headline_ocean_linked_v8 | G | **2.98e+03** | 34.9 – 1.53e+05 | 0.010 | 15.9% | 13.5% [3.6, 39.8] | 1.27e+05 |
 | nathan_headline_ocean_linked_v8 | F | **15.2** | 0.143 – 1.02e+03 | 0.228 | 0.1% | 0.1% [0.0, 0.6] | 5e+03 |
-| nathan_headline_ocean_linked_v8 | **all** | **2.43e+04** | 299 – 1.15e+06 | 0.001 | 100% | – | 5.25e+05 |
-| baseline_ocean_linked_v8 | M | **6.49e-04** | 2.16e-07 – 1.63 | 0.882 | 3.7% | 2.1% [0.2, 16.7] | 0.33 |
-| baseline_ocean_linked_v8 | K | **0.0277** | 1.19e-05 – 49.3 | 0.730 | 82.7% | 88.7% [61.9, 97.7] | 13.5 |
-| baseline_ocean_linked_v8 | G | **0.00151** | 5.90e-07 – 3.51 | 0.853 | 13.5% | 5.6% [0.8, 26.8] | 2.48 |
+| nathan_headline_ocean_linked_v8 | **all** | **2.4e+04** | 295 – 1.13e+06 | 0.001 | 100% | – | 5.20e+05 |
+| baseline_ocean_linked_v8 | M | **5.52e-04** | 1.82e-07 – 1.32 | 0.889 | 3.0% | 1.7% [0.2, 13.7] | 0.284 |
+| baseline_ocean_linked_v8 | K | **0.0277** | 1.19e-05 – 49.3 | 0.730 | 83.3% | 89.4% [63.8, 97.8] | 13.5 |
+| baseline_ocean_linked_v8 | G | **0.00151** | 5.90e-07 – 3.51 | 0.853 | 13.6% | 5.7% [0.9, 27.1] | 2.48 |
 | baseline_ocean_linked_v8 | F | **1.19e-06** | 2.91e-10 – 0.00437 | 0.985 | 0.0% | 0.0% [0.0, 0.1] | 0.00771 |
-| baseline_ocean_linked_v8 | **all** | **0.0337** | 1.44e-05 – 58.5 | 0.718 | 100% | – | 18.7 |
+| baseline_ocean_linked_v8 | **all** | **0.0331** | 1.43e-05 – 57.7 | 0.719 | 100% | – | 18.3 |
 
 **Top Archive planets by ESI, per host type** (Kopparapu+2014 HZ, R < 1.8 R⊕; Schulze-Makuch+2011 4-property ESI):
 
@@ -74,22 +74,22 @@ Inside each tool-using episode a world moves through **lithic → agricultural �
 
 | scenario | stage | median N now | 10th–90th pct | mean | P(N<1) | median share of tool-using time [10th, 90th] |
 |---|---|---|---|---|---|---|
-| nathan_headline_ocean_linked_v8 | lithic | **1.82e+04** | 267 – 8.23e+05 | 6.64e+05 | 0.001 | 0.982 [0.45, 0.999] |
-| nathan_headline_ocean_linked_v8 | agricultural | **242** | 0.688 – 6.86e+04 | 1.55e+05 | 0.116 | 9.13e-04 [1.22e-04, 0.00757] |
-| nathan_headline_ocean_linked_v8 | industrial | **0.0861** | 6.12e-04 – 6.22 | 7.9 | 0.762 | 1.07e-05 [8.05e-07, 1.34e-04] |
-| nathan_headline_ocean_linked_v8 | radio | **0.0627** | 3.47e-04 – 5.87 | 14.8 | 0.776 | 7.58e-06 [4.89e-07, 1.18e-04] |
-| nathan_headline_ocean_linked_v8 | spacefaring | **72.1** | 0.0656 – 4.13e+04 | 7.48e+04 | 0.227 | 0.0127 [8.19e-05, 0.547] |
-| nathan_headline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | **73.5** | 0.0734 – 4.08e+04 | 7.4e+04 | 0.222 | – |
-| baseline_ocean_linked_v8 | lithic | **0.0252** | 1.18e-05 – 42.3 | 1.76e+03 | 0.735 | 0.982 [0.441, 0.999] |
-| baseline_ocean_linked_v8 | agricultural | **3.69e-04** | 5.68e-08 – 1.77 | 355 | 0.883 | 9.23e-04 [1.23e-04, 0.00722] |
-| baseline_ocean_linked_v8 | industrial | **1.22e-07** | 3.66e-11 – 2.51e-04 | 0.00961 | 0.998 | 1.05e-05 [8.30e-07, 1.37e-04] |
-| baseline_ocean_linked_v8 | radio | **8.29e-08** | 2.22e-11 – 2.20e-04 | 0.0225 | 0.998 | 7.59e-06 [4.73e-07, 1.19e-04] |
-| baseline_ocean_linked_v8 | spacefaring | **1.02e-04** | 7.74e-09 – 0.862 | 161 | 0.904 | 0.0128 [8.19e-05, 0.555] |
-| baseline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | **1.03e-04** | 8.17e-09 – 0.864 | 159 | 0.905 | – |
+| nathan_headline_ocean_linked_v8 | lithic | **1.8e+04** | 264 – 8.15e+05 | 6.56e+05 | 0.001 | 0.982 [0.45, 0.999] |
+| nathan_headline_ocean_linked_v8 | agricultural | **239** | 0.681 – 6.77e+04 | 1.53e+05 | 0.117 | 9.13e-04 [1.22e-04, 0.00757] |
+| nathan_headline_ocean_linked_v8 | industrial | **0.0853** | 6.05e-04 – 6.18 | 7.87 | 0.763 | 1.07e-05 [8.05e-07, 1.34e-04] |
+| nathan_headline_ocean_linked_v8 | radio | **0.0621** | 3.43e-04 – 5.84 | 14.7 | 0.776 | 7.58e-06 [4.89e-07, 1.18e-04] |
+| nathan_headline_ocean_linked_v8 | spacefaring | **71.3** | 0.0647 – 4.09e+04 | 7.45e+04 | 0.227 | 0.0127 [8.19e-05, 0.547] |
+| nathan_headline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | **72.7** | 0.0726 – 4.05e+04 | 7.37e+04 | 0.223 | – |
+| baseline_ocean_linked_v8 | lithic | **0.025** | 1.18e-05 – 41.8 | 1.75e+03 | 0.736 | 0.982 [0.441, 0.999] |
+| baseline_ocean_linked_v8 | agricultural | **3.62e-04** | 5.59e-08 – 1.74 | 351 | 0.884 | 9.23e-04 [1.23e-04, 0.00722] |
+| baseline_ocean_linked_v8 | industrial | **1.20e-07** | 3.65e-11 – 2.50e-04 | 0.00955 | 0.998 | 1.05e-05 [8.30e-07, 1.37e-04] |
+| baseline_ocean_linked_v8 | radio | **8.18e-08** | 2.20e-11 – 2.18e-04 | 0.0224 | 0.998 | 7.59e-06 [4.73e-07, 1.19e-04] |
+| baseline_ocean_linked_v8 | spacefaring | **9.91e-05** | 7.54e-09 – 0.855 | 160 | 0.904 | 0.0128 [8.19e-05, 0.555] |
+| baseline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | **1.02e-04** | 8.12e-09 – 0.855 | 158 | 0.905 | – |
 
 **Radio-capable N vs classic SETI-style Drake estimates.** 
-* `nathan_headline_ocean_linked_v8`: median **73.5** radio-capable worlds now (10th–90th 0.0734 – 4.08e+04, P(N<1) = 0.22; median nearest-neighbour distance at the median ≈ 4.86e+03 ly); top drivers: l_stone_yr (4.2 dex), stage_h_space_per_yr (3.4 dex), stage_h_ind_per_yr (1.9 dex), f_plate_tectonics (1.8 dex)
-* `baseline_ocean_linked_v8`: median **1.03e-04** radio-capable worlds now (10th–90th 8.17e-09 – 0.864, P(N<1) = 0.91; below 1, so no radio neighbour is expected at the median); top drivers: l_stone_yr (4.4 dex), tau_stone_tool_intelligence (4.3 dex), stage_h_space_per_yr (3.5 dex), tau_eukaryogenesis (2.7 dex)
+* `nathan_headline_ocean_linked_v8`: median **72.7** radio-capable worlds now (10th–90th 0.0726 – 4.05e+04, P(N<1) = 0.22; median nearest-neighbour distance at the median ≈ 4.88e+03 ly); top drivers: l_stone_yr (4.2 dex), stage_h_space_per_yr (3.4 dex), stage_h_ind_per_yr (1.9 dex), f_plate_tectonics (1.8 dex)
+* `baseline_ocean_linked_v8`: median **1.02e-04** radio-capable worlds now (10th–90th 8.12e-09 – 0.855, P(N<1) = 0.91; below 1, so no radio neighbour is expected at the median); top drivers: l_stone_yr (4.4 dex), tau_stone_tool_intelligence (4.3 dex), stage_h_space_per_yr (3.5 dex), tau_eukaryogenesis (2.7 dex)
 * Sandberg, Drexler & Ord 2018 (arXiv:1806.02404), 'current knowledge' sketch for communicating civilisations: median N = 0.32, mean 27 million, P(N<1) = 52%. This repo's static SDO-style stone-age variant: median 28.8.
 * Radio-only (radio but not yet spacefaring) is a very short stage here, because Earth went from radio to orbital spaceflight in 62 years. Almost all radio-capable worlds are therefore in the spacefaring stage.
 
@@ -374,8 +374,8 @@ Evidence tag (`tag:` in params.yaml): **[MEASURED]** direct observation, census 
 | baseline_ocean_linked [v2] | 200000 | 0.043 | 1.56e-05 – 95.9 | 4.77e+03 | 0.701 | 0.0939 | 26.6 | 2.01e+05 (N<1) |
 | nathan_headline_ocean_linked_v5 [v2] | 100000 | 1.57e+04 | 165 – 1.02e+06 | 9.67e+05 | 0.003 | 3.49e+04 | 5.35e+05 | 437 |
 | baseline_ocean_linked_v5 [v2] | 100000 | 0.0403 | 1.64e-05 – 80 | 2.34e+03 | 0.702 | 0.0899 | 22.9 | 2.07e+05 (N<1) |
-| **nathan_headline_ocean_linked_v8** (headline) [v2] | 100000 | 2.43e+04 | 299 – 1.15e+06 | 8.93e+05 | 0.001 | 5.36e+04 | 5.25e+05 | 378 |
-| baseline_ocean_linked_v8 (literature) [v2] | 100000 | 0.0337 | 1.44e-05 – 58.5 | 2.28e+03 | 0.718 | 0.0743 | 18.7 | 2.27e+05 (N<1) |
+| **nathan_headline_ocean_linked_v8** (headline) [v2] | 100000 | 2.4e+04 | 295 – 1.13e+06 | 8.84e+05 | 0.001 | 5.31e+04 | 5.20e+05 | 379 |
+| baseline_ocean_linked_v8 (literature) [v2] | 100000 | 0.0331 | 1.43e-05 – 57.7 | 2.26e+03 | 0.719 | 0.0732 | 18.3 | 2.29e+05 (N<1) |
 | classic_static_SDO_style | 1000000 | 28.8 | 3.14e-60 – 1.49e+06 | 8.05e+06 | 0.465 | 61.8 | – | 7.75e+03 |
 
 Effect of the headline's new factors (paired draws): without superhabitability the median is 2.21e+03 (headline ×1.08); without cross-lineage tool use it is 622 (×3.84).
@@ -386,14 +386,14 @@ Scenario definitions are in `params.yaml` under `scenarios:`. Full statistics, s
 
 ## What it means (plain language)
 
-* **Headline: radio-or-better civilizations now.** About **73.5** in Nathan's headline (P(<1) ≈ 22%) and **1.03e-04** in the literature baseline (P(<1) ≈ 91%). Radio-or-better is the stage we could in principle detect. The stone-age-or-greater counts below are the secondary metric.
-* **If Earth's history is typical** (Nathan's headline), the Milky Way has about **2.43e+04** worlds with stone-age-or-better tool users right now, and the typical distance to the nearest one is about **378 light-years**. The range is very wide (299 to 1.15e+06), but under these assumptions it is unlikely we are alone (P(N<1) ≈ 0%).
-* **If Earth's history is treated as a lucky draw** that we see only because we exist (the literature baseline), the median falls to **0.0337**, and we are probably the only such world right now (P(N<1) ≈ 72%).
+* **Headline: radio-or-better civilizations now.** About **72.7** in Nathan's headline (P(<1) ≈ 22%) and **1.02e-04** in the literature baseline (P(<1) ≈ 91%). Radio-or-better is the stage we could in principle detect. The stone-age-or-greater counts below are the secondary metric.
+* **If Earth's history is typical** (Nathan's headline), the Milky Way has about **2.4e+04** worlds with stone-age-or-better tool users right now, and the typical distance to the nearest one is about **379 light-years**. The range is very wide (295 to 1.13e+06), but under these assumptions it is unlikely we are alone (P(N<1) ≈ 0%).
+* **If Earth's history is treated as a lucky draw** that we see only because we exist (the literature baseline), the median falls to **0.0331**, and we are probably the only such world right now (P(N<1) ≈ 72%).
 * **The data cannot yet decide between those two views.** The biggest swings come from how often planets have both land and ocean, how long a stone-age-or-later phase lasts, plate tectonics, and the hard-step timescales. Star counts and η⊕ matter much less (η⊕ for K stars swings the headline by ~0.6 orders of magnitude).
 * **What Nathan's two new factors do.** Superhabitable worlds change the answer only slightly (×1.08). Treating tool use as fast and repeatable matters more (×3.8). This is probably mostly through faster re-emergence after a collapse, because the first arrival moves by only ~0.5 of ~4.4 Gyr.
 * **Stone-age worlds are effectively invisible** at interstellar distances, so a large N is consistent with the silence we observe.
 * **Most tool-using worlds would still be in the stone age.** That is why the radio-or-better headline is far below the stone-age count: in the stage breakdown, most tool-using time is spent in the lithic stage, because Earth took 3.3 Myr to get from stone tools to farming.
-* **K dwarfs dominate.** Orange K stars supply most of N in both framings (79% headline, 83% baseline). They are ~1.4–4.5× more common than G stars, have a higher η⊕ range and long habitable windows. M dwarfs are ~6–10× more numerous than K dwarfs but carry the flare and tidal-locking/water-loss penalties. The superhabitability boost (K only) adds just a few percentage points. F stars contribute ~0.1%: they are rare (~2–3% of stars), their continuously-habitable-zone windows (1.4–5 Gyr, Cuntz & Guinan 2016) are mostly shorter than the ~4-Gyr Earth-like path to tool use, and they carry a UV penalty.
+* **K dwarfs dominate.** Orange K stars supply most of N in both framings (80% headline, 83% baseline). They are ~1.4–4.5× more common than G stars, have a higher η⊕ range and long habitable windows. M dwarfs are ~6–10× more numerous than K dwarfs but carry the flare and tidal-locking/water-loss penalties. The superhabitability boost (K only) adds just a few percentage points. F stars contribute ~0.1%: they are rare (~2–3% of stars), their continuously-habitable-zone windows (1.4–5 Gyr, Cuntz & Guinan 2016) are mostly shorter than the ~4-Gyr Earth-like path to tool use, and they carry a UV penalty.
 
 ## Ocean-intelligence path (2026-10-17)
 
@@ -431,11 +431,13 @@ No factor is fitted to data, so there is no fitted trend to hold out; the two Ar
 
 **Oct 26 data-anchored new variables (v5).** These are metallicity occurrence (Wang & Fischer 2015 + Hayden+2015), galactic-habitable-zone exposure spread with radial migration (Frankel+2018), oxygenation timing for fire-level O2 (land path only) and extinction recovery (Kirchner & Weil 2000). Guess-based candidates were removed. **Radio-or-better median:** headline_ocean_linked 62 → **32.2** (10–90% 0.016–5.09e+04, P(<1) 0.29); baseline_ocean_linked 8.06e-05 → **7.75e-05** (P(<1) 0.90). Chart: ![v5](rigor/v5_radio.png)
 
-**Nov 9 v8 (new headline).** Nine data-backed features on top of v5 (land/ocean from Boley 2025 + Höning & Spohn 2023; η⊕ Bryson 2021 / Gillis 2026; thick-disk Zink 2023; recovery Lyson/Kirchner; glacial PAGES; impacts Harris & Chodas; M-flare JWST bound; pt_best Skemer 2025). `q_regress` Seshat floor dropped after audit. **Radio-or-better median:** v5 32.2 → **73.5** (10–90% 0.0734–4.08e+04, P(<1) 0.22; stone-age-or-greater 2.43e+04); baseline 7.75e-05 → **0.000103** (P(<1) 0.91). Paired shift +0.309 dex. Sensitivities: env-paced 71.1; Tyrrell replaces PT×moon 150; Tyrrell replaces moon only 14.8. Audit: PASS. Details: [rigor/RIGOR_SUMMARY.md](rigor/RIGOR_SUMMARY.md) §11, [`rigor/v8.json`](rigor/v8.json), [`v8_audit_fixes.md`](rigor/v8_audit_fixes.md). Chart: ![v8](rigor/v8_radio.png)
+**Nov 9 v8.** Nine data-backed features on top of v5 (land/ocean from Boley 2025 + Höning & Spohn 2023; η⊕ Bryson 2021 / Gillis 2026; thick-disk Zink 2023; recovery Lyson/Kirchner; glacial PAGES; impacts Harris & Chodas; M-flare JWST bound; pt_best Skemer 2025). `q_regress` Seshat floor dropped after audit. **Radio-or-better median:** v5 32.2 → **73.5** (10–90% 0.0734–4.08e+04, P(<1) 0.22; stone-age-or-greater 2.43e+04); baseline 7.75e-05 → **0.000103** (P(<1) 0.91). Paired shift +0.309 dex. Sensitivities: env-paced 71.1; Tyrrell replaces PT×moon 150; Tyrrell replaces moon only 14.8. Audit: PASS. Details: [rigor/RIGOR_SUMMARY.md](rigor/RIGOR_SUMMARY.md) §11, [`rigor/v8.json`](rigor/v8.json), [`v8_audit_fixes.md`](rigor/v8_audit_fixes.md). Chart: ![v8](rigor/v8_radio.png)
+
+**Nov 30 v9 (new headline).** Same v8 scenario with the M-dwarf flare cap updated from 0 of 6 JWST thermal-emission nulls (high 0.39) to 0 of 9 (high 0.28 = 1−0.05^(1/9), two-decimal rounding). Added LTT 1445 A b (Ih et al., arXiv:2611.17300, unreviewed 12 Nov 2026 preprint), GJ 3929 b (Xue+2025, doi:10.3847/2041-8213/ae2098), and GJ 1132 b (Xue+2024, ApJL 973 L8). **Radio-or-better median:** 73.5 → **72.7** (10–90% 0.0726–4.05e4, P(<1) 0.223; stone-age-or-greater 2.40e4); literature baseline 1.03e-4 → **1.02e-4**. Paired shift vs v5 +0.305 dex. Audit: PASS. Details: [`rigor/v9_jwst.md`](rigor/v9_jwst.md).
 
 ## No-probe (Fermi) side analysis (2026-10-28)
 
-A side analysis, **not applied to the headline** (still conditioned on the v5 draws; the published headline is now v8, median 73.5). It asks how the radio-or-better distribution changes if we condition on no alien probe having been found near Earth. Each v5 draw is weighted by P(no probe | draw) = exp(-f_send x f_det x probe arrivals still alive). Probe arrivals are counted from every civilization that ever reached the spacefaring stage, using the model's own history. Crossing times come from Hart (1975) and Nicholson & Forgan (2013). The searched regions come from Freitas & Valdes (1980, 1985) and Valdes & Freitas (1983). Probe lifetimes per parking location combine the Grun et al. (1985) meteoroid flux, cross-checked against the lunar cratering record, with published orbit-stability studies. f_send and f_det are [GUESS] and are only swept, never fixed. The only regions actually searched, the Earth-Moon Lagrange points, empty within about a century, so even with f_send x f_det = 1 the headline median only drops to 5.82. Long-lived parking spots (Trojans, main belt) would constrain strongly, but they have not been searched to metre-scale limits. Details: [rigor/RIGOR_SUMMARY.md](rigor/RIGOR_SUMMARY.md) section 10, [`rigor/v6_probe.json`](rigor/v6_probe.json), charts [`v6_probe.png`](rigor/v6_probe.png) and [`v6b_probe.png`](rigor/v6b_probe.png).
+A side analysis, **not applied to the headline** (still conditioned on the v5 draws; the published headline is now v9, median 72.7). It asks how the radio-or-better distribution changes if we condition on no alien probe having been found near Earth. Each v5 draw is weighted by P(no probe | draw) = exp(-f_send x f_det x probe arrivals still alive). Probe arrivals are counted from every civilization that ever reached the spacefaring stage, using the model's own history. Crossing times come from Hart (1975) and Nicholson & Forgan (2013). The searched regions come from Freitas & Valdes (1980, 1985) and Valdes & Freitas (1983). Probe lifetimes per parking location combine the Grun et al. (1985) meteoroid flux, cross-checked against the lunar cratering record, with published orbit-stability studies. f_send and f_det are [GUESS] and are only swept, never fixed. The only regions actually searched, the Earth-Moon Lagrange points, empty within about a century, so even with f_send x f_det = 1 the headline median only drops to 5.82. Long-lived parking spots (Trojans, main belt) would constrain strongly, but they have not been searched to metre-scale limits. Details: [rigor/RIGOR_SUMMARY.md](rigor/RIGOR_SUMMARY.md) section 10, [`rigor/v6_probe.json`](rigor/v6_probe.json), charts [`v6_probe.png`](rigor/v6_probe.png) and [`v6b_probe.png`](rigor/v6b_probe.png).
 
 ## Caveats
 

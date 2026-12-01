@@ -25,8 +25,8 @@ N = expected number of Milky Way worlds with stone-age-or-greater tool users ali
 | baseline_ocean_linked | 0.043 | 4.77e+03 | 1.56e-05 | 95.9 | 0.701 | 0.664 | 0.059 | median 0.00783 / mean 1.3e+03 | 26.6 | 13890 |
 | nathan_headline_ocean_linked_v5 | 1.57e+04 | 9.67e+05 | 165 | 1.02e+06 | 0.003 | 0.002 | 0.004 | median 5.58e+03 / mean 3.63e+05 | 5.35e+05 | 100000 |
 | baseline_ocean_linked_v5 | 0.0403 | 2.34e+03 | 1.64e-05 | 80 | 0.702 | 0.666 | 0.061 | median 0.00638 / mean 613 | 22.9 | 6945 |
-| nathan_headline_ocean_linked_v8 | 2.43e+04 | 8.93e+05 | 299 | 1.15e+06 | 0.001 | 0.001 | 0.003 | median 7.99e+03 / mean 3.07e+05 | 5.25e+05 | 100000 |
-| baseline_ocean_linked_v8 | 0.0337 | 2.28e+03 | 1.44e-05 | 58.5 | 0.718 | 0.680 | 0.054 | median 0.00518 / mean 616 | 18.7 | 6945 |
+| nathan_headline_ocean_linked_v8 | 2.4e+04 | 8.84e+05 | 295 | 1.13e+06 | 0.001 | 0.001 | 0.003 | median 7.91e+03 / mean 3.04e+05 | 5.20e+05 | 100000 |
+| baseline_ocean_linked_v8 | 0.0331 | 2.26e+03 | 1.43e-05 | 57.7 | 0.719 | 0.681 | 0.055 | median 0.00512 / mean 612 | 18.3 | 6945 |
 | classic_static_SDO_style | 28.8 | 8.05e+06 | 3.14e-60 | 1.49e+06 | 0.465 | 0.463 | 0.007 | (static) | – | – |
 
 ## Worlds vs tool-using species (species_per_tool_world)
@@ -52,8 +52,8 @@ species_now = N_now x concurrent hominin-grade species per tool world (log-unifo
 | baseline_ocean_linked | 0.043 | 0.0939 | 3.26e-05 – 212 | 1.43e+04 | 26.6 | 317 | 5.25e+04 |
 | nathan_headline_ocean_linked_v5 | 1.57e+04 | 3.49e+04 | 353 – 2.37e+06 | 2.39e+06 | 5.35e+05 | 6.29e+06 | 1.22e+05 |
 | baseline_ocean_linked_v5 | 0.0403 | 0.0899 | 3.43e-05 – 179 | 5.7e+03 | 22.9 | 261 | 4.13e+04 |
-| nathan_headline_ocean_linked_v8 | 2.43e+04 | 5.36e+04 | 649 – 2.67e+06 | 2.20e+06 | 5.25e+05 | 6.16e+06 | 4.74e+05 |
-| baseline_ocean_linked_v8 | 0.0337 | 0.0743 | 3.07e-05 – 141 | 5.47e+03 | 18.7 | 219 | 1.13e+05 |
+| nathan_headline_ocean_linked_v8 | 2.4e+04 | 5.31e+04 | 643 – 2.65e+06 | 2.18e+06 | 5.20e+05 | 6.11e+06 | 4.72e+05 |
+| baseline_ocean_linked_v8 | 0.0331 | 0.0732 | 3.03e-05 – 139 | 5.43e+03 | 18.3 | 216 | 1.13e+05 |
 | classic_static_SDO_style | 28.8 | 61.8 | 6.93e-60 – 3.40e+06 | 2.00e+07 | – | – | – |
 
 ## Similarity-weight variants — similarity_weighted
@@ -198,16 +198,16 @@ p = ESI^k per body; weight = bootstrap mean over the Archive HZ-rocky ESI popula
 
 | population, exponent | median weight | median N_now | mean | 10th–90th | P(N<1) | P(1<=N<=3) | median N_ever |
 |---|---|---|---|---|---|---|---|
-| conservative_k1 | 0.849 | 2.43e+04 | 8.93e+05 | 299 – 1.15e+06 | 0.001 | 0.003 | 5.25e+05 |
-| conservative_k10 | 0.243 | 6.91e+03 | 2.57e+05 | 84.4 – 3.27e+05 | 0.004 | 0.006 | 1.49e+05 |
-| conservative_k2 | 0.725 | 2.07e+04 | 7.63e+05 | 254 – 9.80e+05 | 0.001 | 0.003 | 4.48e+05 |
-| conservative_k3 | 0.623 | 1.78e+04 | 6.55e+05 | 218 – 8.40e+05 | 0.002 | 0.003 | 3.84e+05 |
-| conservative_k5 | 0.465 | 1.33e+04 | 4.90e+05 | 163 – 6.28e+05 | 0.002 | 0.004 | 2.86e+05 |
-| optimistic_k1 | 0.865 | 2.47e+04 | 9.09e+05 | 304 – 1.17e+06 | 0.001 | 0.002 | 5.33e+05 |
-| optimistic_k10 | 0.281 | 8e+03 | 2.95e+05 | 98.2 – 3.78e+05 | 0.004 | 0.006 | 1.73e+05 |
-| optimistic_k2 | 0.751 | 2.15e+04 | 7.89e+05 | 264 – 1.01e+06 | 0.001 | 0.003 | 4.63e+05 |
-| optimistic_k3 | 0.655 | 1.87e+04 | 6.88e+05 | 230 – 8.83e+05 | 0.001 | 0.003 | 4.04e+05 |
-| optimistic_k5 | 0.505 | 1.44e+04 | 5.30e+05 | 177 – 6.82e+05 | 0.002 | 0.004 | 3.11e+05 |
+| conservative_k1 | 0.849 | 2.4e+04 | 8.84e+05 | 295 – 1.13e+06 | 0.001 | 0.003 | 5.20e+05 |
+| conservative_k10 | 0.243 | 6.84e+03 | 2.54e+05 | 83.6 – 3.24e+05 | 0.004 | 0.006 | 1.47e+05 |
+| conservative_k2 | 0.725 | 2.05e+04 | 7.55e+05 | 252 – 9.69e+05 | 0.001 | 0.003 | 4.43e+05 |
+| conservative_k3 | 0.623 | 1.76e+04 | 6.48e+05 | 216 – 8.33e+05 | 0.002 | 0.003 | 3.80e+05 |
+| conservative_k5 | 0.465 | 1.31e+04 | 4.85e+05 | 161 – 6.21e+05 | 0.002 | 0.004 | 2.84e+05 |
+| optimistic_k1 | 0.865 | 2.44e+04 | 8.99e+05 | 301 – 1.15e+06 | 0.001 | 0.003 | 5.29e+05 |
+| optimistic_k10 | 0.281 | 7.92e+03 | 2.92e+05 | 97.3 – 3.75e+05 | 0.004 | 0.006 | 1.72e+05 |
+| optimistic_k2 | 0.751 | 2.12e+04 | 7.81e+05 | 261 – 1.00e+06 | 0.001 | 0.003 | 4.59e+05 |
+| optimistic_k3 | 0.655 | 1.85e+04 | 6.81e+05 | 228 – 8.75e+05 | 0.001 | 0.003 | 4.01e+05 |
+| optimistic_k5 | 0.505 | 1.43e+04 | 5.25e+05 | 175 – 6.75e+05 | 0.002 | 0.004 | 3.09e+05 |
 
 ## nathan_headline: effect of each new factor (paired draws: per comparison (see table))
 
@@ -278,16 +278,16 @@ Each host type has its own star fraction (RECONS / Kroupa IMF), eta-Earth, habit
 | baseline_ocean_linked_v5 | G | 0.00104 | 3.83e-07 – 2.95 | 185 | 0.864 | 7.9% | 3.2% [0.5, 14.7] | 2.19 | 1.22e+03 | – |
 | baseline_ocean_linked_v5 | F | 9.78e-07 | 2.12e-10 – 0.00452 | 1.18 | 0.986 | 0.1% | 0.0% [0.0, 0.1] | 0.00768 | 5.07 | – |
 | baseline_ocean_linked_v5 | **all** | 0.0403 | 1.64e-05 – 80 | 2.34e+03 | 0.702 | 100% | – | 22.9 | 1.73e+04 | – |
-| nathan_headline_ocean_linked_v8 | M | 396 | 3.47 – 2.99e+04 | 4.34e+04 | 0.053 | 4.9% | 1.8% [0.2, 13.8] | 7.29e+03 | 7.02e+03 | 0.849 |
-| nathan_headline_ocean_linked_v8 | K | 1.81e+04 | 217 – 8.78e+05 | 7.08e+05 | 0.002 | 79.3% | 81.1% [52.7, 94.3] | 3.22e+05 | 1.74e+05 | 0.841 |
-| nathan_headline_ocean_linked_v8 | G | 2.98e+03 | 34.9 – 1.53e+05 | 1.41e+05 | 0.010 | 15.7% | 13.4% [3.6, 39.5] | 1.27e+05 | 1.79e+04 | 0.849 |
+| nathan_headline_ocean_linked_v8 | M | 338 | 3.02 – 2.46e+04 | 3.41e+04 | 0.057 | 3.9% | 1.5% [0.2, 11.2] | 6.18e+03 | 5.94e+03 | 0.849 |
+| nathan_headline_ocean_linked_v8 | K | 1.81e+04 | 217 – 8.78e+05 | 7.08e+05 | 0.002 | 80.1% | 81.8% [53.9, 94.5] | 3.22e+05 | 1.74e+05 | 0.841 |
+| nathan_headline_ocean_linked_v8 | G | 2.98e+03 | 34.9 – 1.53e+05 | 1.41e+05 | 0.010 | 15.9% | 13.5% [3.6, 39.8] | 1.27e+05 | 1.79e+04 | 0.849 |
 | nathan_headline_ocean_linked_v8 | F | 15.2 | 0.143 – 1.02e+03 | 1.17e+03 | 0.228 | 0.1% | 0.1% [0.0, 0.6] | 5e+03 | 96.9 | 0.849 |
-| nathan_headline_ocean_linked_v8 | **all** | 2.43e+04 | 299 – 1.15e+06 | 8.93e+05 | 0.001 | 100% | – | 5.25e+05 | 1.99e+05 | – |
-| baseline_ocean_linked_v8 | M | 6.49e-04 | 2.16e-07 – 1.63 | 84.4 | 0.882 | 3.7% | 2.1% [0.2, 16.7] | 0.33 | 1.78e+03 | – |
-| baseline_ocean_linked_v8 | K | 0.0277 | 1.19e-05 – 49.3 | 1.89e+03 | 0.730 | 82.7% | 88.7% [61.9, 97.7] | 13.5 | 4.16e+04 | – |
-| baseline_ocean_linked_v8 | G | 0.00151 | 5.90e-07 – 3.51 | 309 | 0.853 | 13.5% | 5.6% [0.8, 26.8] | 2.48 | 4.25e+03 | – |
+| nathan_headline_ocean_linked_v8 | **all** | 2.4e+04 | 295 – 1.13e+06 | 8.84e+05 | 0.001 | 100% | – | 5.20e+05 | 1.98e+05 | – |
+| baseline_ocean_linked_v8 | M | 5.52e-04 | 1.82e-07 – 1.32 | 67.3 | 0.889 | 3.0% | 1.7% [0.2, 13.7] | 0.284 | 1.51e+03 | – |
+| baseline_ocean_linked_v8 | K | 0.0277 | 1.19e-05 – 49.3 | 1.89e+03 | 0.730 | 83.3% | 89.4% [63.8, 97.8] | 13.5 | 4.16e+04 | – |
+| baseline_ocean_linked_v8 | G | 0.00151 | 5.90e-07 – 3.51 | 309 | 0.853 | 13.6% | 5.7% [0.9, 27.1] | 2.48 | 4.25e+03 | – |
 | baseline_ocean_linked_v8 | F | 1.19e-06 | 2.91e-10 – 0.00437 | 0.834 | 0.985 | 0.0% | 0.0% [0.0, 0.1] | 0.00771 | 17.6 | – |
-| baseline_ocean_linked_v8 | **all** | 0.0337 | 1.44e-05 – 58.5 | 2.28e+03 | 0.718 | 100% | – | 18.7 | 4.77e+04 | – |
+| baseline_ocean_linked_v8 | **all** | 0.0331 | 1.43e-05 – 57.7 | 2.26e+03 | 0.719 | 100% | – | 18.3 | 4.74e+04 | – |
 
 Top Archive planets by ESI per host type (Kopparapu+2014 HZ, R < 1.8 R_earth; conservative / optimistic counts):
 
@@ -370,18 +370,18 @@ Stage chain inside each tool-using episode: lithic -> agricultural -> industrial
 | baseline_ocean_linked_v5 | radio | 4.32e-08 | 9.30e-12 – 1.81e-04 | 0.0498 | 0.998 | 8.19e-06 [4.74e-07, 1.49e-04] | 0.0561 |
 | baseline_ocean_linked_v5 | spacefaring | 7.84e-05 | 4.20e-09 – 1.12 | 354 | 0.897 | 0.0215 [1.22e-04, 0.833] | 781 |
 | baseline_ocean_linked_v5 | **radio-capable (radio + spacefaring)** | 7.75e-05 | 4.54e-09 – 1.1 | 351 | 0.898 | – | 781 |
-| nathan_headline_ocean_linked_v8 | lithic | 1.82e+04 | 267 – 8.23e+05 | 6.64e+05 | 0.001 | 0.982 [0.45, 0.999] | 1.59e+05 |
-| nathan_headline_ocean_linked_v8 | agricultural | 242 | 0.688 – 6.86e+04 | 1.55e+05 | 0.116 | 9.13e-04 [1.22e-04, 0.00757] | 2.13e+04 |
-| nathan_headline_ocean_linked_v8 | industrial | 0.0861 | 6.12e-04 – 6.22 | 7.9 | 0.762 | 1.07e-05 [8.05e-07, 1.34e-04] | 1.83 |
-| nathan_headline_ocean_linked_v8 | radio | 0.0627 | 3.47e-04 – 5.87 | 14.8 | 0.776 | 7.58e-06 [4.89e-07, 1.18e-04] | 1.5 |
-| nathan_headline_ocean_linked_v8 | spacefaring | 72.1 | 0.0656 – 4.13e+04 | 7.48e+04 | 0.227 | 0.0127 [8.19e-05, 0.547] | 1.86e+04 |
-| nathan_headline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | 73.5 | 0.0734 – 4.08e+04 | 7.4e+04 | 0.222 | – | 1.86e+04 |
-| baseline_ocean_linked_v8 | lithic | 0.0252 | 1.18e-05 – 42.3 | 1.76e+03 | 0.735 | 0.982 [0.441, 0.999] | 3.82e+04 |
-| baseline_ocean_linked_v8 | agricultural | 3.69e-04 | 5.68e-08 – 1.77 | 355 | 0.883 | 9.23e-04 [1.23e-04, 0.00722] | 5.1e+03 |
-| baseline_ocean_linked_v8 | industrial | 1.22e-07 | 3.66e-11 – 2.51e-04 | 0.00961 | 0.998 | 1.05e-05 [8.30e-07, 1.37e-04] | 0.437 |
-| baseline_ocean_linked_v8 | radio | 8.29e-08 | 2.22e-11 – 2.20e-04 | 0.0225 | 0.998 | 7.59e-06 [4.73e-07, 1.19e-04] | 0.358 |
-| baseline_ocean_linked_v8 | spacefaring | 1.02e-04 | 7.74e-09 – 0.862 | 161 | 0.904 | 0.0128 [8.19e-05, 0.555] | 4.44e+03 |
-| baseline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | 1.03e-04 | 8.17e-09 – 0.864 | 159 | 0.905 | – | 4.44e+03 |
+| nathan_headline_ocean_linked_v8 | lithic | 1.8e+04 | 264 – 8.15e+05 | 6.56e+05 | 0.001 | 0.982 [0.45, 0.999] | 1.59e+05 |
+| nathan_headline_ocean_linked_v8 | agricultural | 239 | 0.681 – 6.77e+04 | 1.53e+05 | 0.117 | 9.13e-04 [1.22e-04, 0.00757] | 2.11e+04 |
+| nathan_headline_ocean_linked_v8 | industrial | 0.0853 | 6.05e-04 – 6.18 | 7.87 | 0.763 | 1.07e-05 [8.05e-07, 1.34e-04] | 1.83 |
+| nathan_headline_ocean_linked_v8 | radio | 0.0621 | 3.43e-04 – 5.84 | 14.7 | 0.776 | 7.58e-06 [4.89e-07, 1.18e-04] | 1.49 |
+| nathan_headline_ocean_linked_v8 | spacefaring | 71.3 | 0.0647 – 4.09e+04 | 7.45e+04 | 0.227 | 0.0127 [8.19e-05, 0.547] | 1.85e+04 |
+| nathan_headline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | 72.7 | 0.0726 – 4.05e+04 | 7.37e+04 | 0.223 | – | 1.85e+04 |
+| baseline_ocean_linked_v8 | lithic | 0.025 | 1.18e-05 – 41.8 | 1.75e+03 | 0.736 | 0.982 [0.441, 0.999] | 3.79e+04 |
+| baseline_ocean_linked_v8 | agricultural | 3.62e-04 | 5.59e-08 – 1.74 | 351 | 0.884 | 9.23e-04 [1.23e-04, 0.00722] | 5.05e+03 |
+| baseline_ocean_linked_v8 | industrial | 1.20e-07 | 3.65e-11 – 2.50e-04 | 0.00955 | 0.998 | 1.05e-05 [8.30e-07, 1.37e-04] | 0.436 |
+| baseline_ocean_linked_v8 | radio | 8.18e-08 | 2.20e-11 – 2.18e-04 | 0.0224 | 0.998 | 7.59e-06 [4.73e-07, 1.19e-04] | 0.357 |
+| baseline_ocean_linked_v8 | spacefaring | 9.91e-05 | 7.54e-09 – 0.855 | 160 | 0.904 | 0.0128 [8.19e-05, 0.555] | 4.43e+03 |
+| baseline_ocean_linked_v8 | **radio-capable (radio + spacefaring)** | 1.02e-04 | 8.12e-09 – 0.855 | 158 | 0.905 | – | 4.43e+03 |
 
 Radio-capable N vs classic SETI-style Drake: Sandberg, Drexler & Ord 2018's 'current knowledge' sketch gives median N = 0.32, mean 27 million, P(N<1) = 52% (communicating civilisations; their Table 1). This model's static SDO-style stone-age variant: median 28.8.
 
@@ -398,8 +398,8 @@ Radio-capable N vs classic SETI-style Drake: Sandberg, Drexler & Ord 2018's 'cur
 | baseline_ocean_linked | 1.19e+06 [3.18e+04, 2.08e+07] | 4.45e+06 (N<1) | l_stone_yr 4.5; tau_stone_tool_intelligence 4.4; stage_h_space_per_yr 3.6; f_land_and_ocean 2.9; tau_eukaryogenesis 2.6 |
 | nathan_headline_ocean_linked_v5 | 1.21e+06 [3.07e+04, 2.01e+07] | 7.33e+03 | l_stone_yr 4.4; stage_h_space_per_yr 3.7; f_land_and_ocean 3.1; f_plate_tectonics 2.6; stage_h_ind_per_yr 1.9 |
 | baseline_ocean_linked_v5 | 1.18e+06 [3.33e+04, 2.06e+07] | 4.73e+06 (N<1) | l_stone_yr 4.5; tau_stone_tool_intelligence 4.2; stage_h_space_per_yr 3.9; f_plate_tectonics 2.8; f_land_and_ocean 2.7 |
-| nathan_headline_ocean_linked_v8 | 1.39e+06 [3.07e+04, 1.56e+07] | 4.86e+03 | l_stone_yr 4.2; stage_h_space_per_yr 3.4; stage_h_ind_per_yr 1.9; f_plate_tectonics 1.8; stage_h_radio_per_yr 1.8 |
-| baseline_ocean_linked_v8 | 1.38e+06 [3.33e+04, 1.56e+07] | 4.11e+06 (N<1) | l_stone_yr 4.4; tau_stone_tool_intelligence 4.3; stage_h_space_per_yr 3.5; tau_eukaryogenesis 2.7; tau_abiogenesis 2.6 |
+| nathan_headline_ocean_linked_v8 | 1.39e+06 [3.07e+04, 1.56e+07] | 4.88e+03 | l_stone_yr 4.2; stage_h_space_per_yr 3.4; stage_h_ind_per_yr 1.9; f_plate_tectonics 1.8; stage_h_radio_per_yr 1.8 |
+| baseline_ocean_linked_v8 | 1.38e+06 [3.33e+04, 1.56e+07] | 4.13e+06 (N<1) | l_stone_yr 4.4; tau_stone_tool_intelligence 4.3; stage_h_space_per_yr 3.5; tau_eukaryogenesis 2.7; tau_abiogenesis 2.6 |
 
 ## Spacing: equal-cube side and median nearest-neighbour distance (disk volume ~7.9e12 ly³, user-supplied)
 
@@ -424,8 +424,8 @@ Cube side = (V/N)^(1/3). Nearest-neighbour: random (Poisson) placement; 3D media
 | baseline_ocean_linked | 0.043 | 5.69e+04 | 2.01e+05 (N<1: none expected) | 2D thin disk | 4.25e+03 | 1.05e+07 (N<1: none expected) |
 | nathan_headline_ocean_linked_v5 | 1.57e+04 | 796 | 437 | 3D | 108 | 3.25e+03 |
 | baseline_ocean_linked_v5 | 0.0403 | 5.81e+04 | 2.07e+05 (N<1: none expected) | 2D thin disk | 4.65e+03 | 1.03e+07 (N<1: none expected) |
-| nathan_headline_ocean_linked_v8 | 2.43e+04 | 688 | 378 | 3D | 104 | 2.41e+03 |
-| baseline_ocean_linked_v8 | 0.0337 | 6.17e+04 | 2.27e+05 (N<1: none expected) | 2D thin disk | 5.44e+03 | 1.10e+07 (N<1: none expected) |
+| nathan_headline_ocean_linked_v8 | 2.4e+04 | 691 | 379 | 3D | 105 | 2.42e+03 |
+| baseline_ocean_linked_v8 | 0.0331 | 6.21e+04 | 2.29e+05 (N<1: none expected) | 2D thin disk | 5.48e+03 | 1.10e+07 (N<1: none expected) |
 | classic_static_SDO_style | 28.8 | 6.49e+03 | 7.75e+03 | 2D thin disk | 95.7 | 2.35e+34 (N<1: none expected) |
 
 ## Comparison with the user's claims
@@ -449,8 +449,8 @@ Cube side = (V/N)^(1/3). Nearest-neighbour: random (Poisson) placement; 3D media
 | baseline_ocean_linked | 0.043 | 0.059 | 0.299 | 26.6 | 0.056 | 0.450 |
 | nathan_headline_ocean_linked_v5 | 1.57e+04 | 0.004 | 0.997 | 5.35e+05 | 0.000 | 1.000 |
 | baseline_ocean_linked_v5 | 0.0403 | 0.061 | 0.298 | 22.9 | 0.053 | 0.437 |
-| nathan_headline_ocean_linked_v8 | 2.43e+04 | 0.003 | 0.999 | 5.25e+05 | 0.000 | 1.000 |
-| baseline_ocean_linked_v8 | 0.0337 | 0.054 | 0.282 | 18.7 | 0.056 | 0.422 |
+| nathan_headline_ocean_linked_v8 | 2.4e+04 | 0.003 | 0.999 | 5.20e+05 | 0.000 | 1.000 |
+| baseline_ocean_linked_v8 | 0.0331 | 0.055 | 0.281 | 18.3 | 0.057 | 0.422 |
 
 ## Exomoon effect (paired, same draws)
 Median N_now with exomoons 0.00357 vs without 0.00295; per-sample log10(N_with/N_without): median 0.008 dex, 90th pct 0.326, 99th pct 1.077. Median share of habitable bodies that are moons: M 0.0111, K 0.0196, G 0.0178, F 0.0339.
@@ -479,8 +479,8 @@ All parameters at their `best` values; hard-step expected times set equal to Ear
 | baseline_ocean_linked | 2.2e+04 | 8.22e+03 | 5.37e+05 | 0.942 |
 | nathan_headline_ocean_linked_v5 | 5.11e+04 | 2.01e+04 | 4.56e+05 | 0.945 |
 | baseline_ocean_linked_v5 | 1.73e+04 | 6.47e+03 | 4.89e+05 | 0.942 |
-| nathan_headline_ocean_linked_v8 | 1.99e+05 | 7.1e+04 | 9.80e+05 | 0.965 |
-| baseline_ocean_linked_v8 | 4.77e+04 | 1.61e+04 | 1.04e+06 | 0.963 |
+| nathan_headline_ocean_linked_v8 | 1.98e+05 | 7.07e+04 | 9.76e+05 | 0.97 |
+| baseline_ocean_linked_v8 | 4.74e+04 | 1.6e+04 | 1.04e+06 | 0.968 |
 
 ## Sensitivity — baseline
 
@@ -875,46 +875,46 @@ P(tau_abiogenesis<1 Gyr): prior 0.50 -> posterior 0.42; posterior P(tau_intellig
 
 ## Sensitivity — nathan_headline_ocean_linked_v8
 
-ESS = 100000 of 100000 samples. Median share of N_now from G/K hosts: 0.982. Median epoch of peak N(t): 0.01 Gyr ago. Median mean-age of habitable planets: 6.84 Gyr.
+ESS = 100000 of 100000 samples. Median share of N_now from G/K hosts: 0.985. Median epoch of peak N(t): 0.01 Gyr ago. Median mean-age of habitable planets: 6.84 Gyr.
 P(tau_abiogenesis<1 Gyr): prior 1.00 -> posterior 1.00; posterior P(tau_intelligence<5 Gyr) = 1.00.
 
 | parameter | Spearman rho vs log10 N | median log10N (param low 10%) | (param high 10%) | swing (dex) |
 |---|---|---|---|---|
-| l_stone_yr | +0.560 | 2.72 | 5.10 | 2.39 |
-| f_plate_tectonics | +0.422 | 3.48 | 5.33 | 1.85 |
-| f_large_moon | +0.294 | 3.77 | 5.06 | 1.29 |
-| m_recurrence | -0.287 | 4.91 | 3.67 | 1.24 |
-| f_ocean_fecundity | +0.234 | 3.96 | 4.98 | 1.02 |
-| f_jupiter_shield | +0.206 | 3.93 | 4.86 | 0.93 |
+| l_stone_yr | +0.560 | 2.71 | 5.10 | 2.39 |
+| f_plate_tectonics | +0.422 | 3.47 | 5.33 | 1.85 |
+| f_large_moon | +0.294 | 3.76 | 5.06 | 1.29 |
+| m_recurrence | -0.287 | 4.91 | 3.66 | 1.24 |
+| f_ocean_fecundity | +0.233 | 3.96 | 4.98 | 1.02 |
+| f_jupiter_shield | +0.206 | 3.92 | 4.85 | 0.93 |
 | f_ghz | +0.203 | 3.93 | 4.85 | 0.92 |
 | r_ster0_per_gyr | -0.116 | 4.53 | 3.82 | 0.71 |
-| ne_K | +0.128 | 4.11 | 4.69 | 0.58 |
-| f_rocky_composition | +0.111 | 4.10 | 4.66 | 0.56 |
+| ne_K | +0.129 | 4.11 | 4.69 | 0.58 |
+| f_rocky_composition | +0.112 | 4.10 | 4.65 | 0.56 |
 | f_land_and_ocean | +0.102 | 4.11 | 4.61 | 0.50 |
-| f_exomoon_host | +0.072 | 4.31 | 4.70 | 0.39 |
-| stage_tau_agri_yr | +0.082 | 4.17 | 4.52 | 0.35 |
-| f_k_activity | +0.057 | 4.23 | 4.52 | 0.29 |
+| f_exomoon_host | +0.072 | 4.30 | 4.70 | 0.39 |
+| stage_tau_agri_yr | +0.082 | 4.17 | 4.51 | 0.34 |
 | f_ocean_world_gk | -0.058 | 4.50 | 4.21 | 0.29 |
+| f_k_activity | +0.057 | 4.23 | 4.52 | 0.29 |
 
 ## Sensitivity — baseline_ocean_linked_v8
 
-ESS = 6945 of 100000 samples. Median share of N_now from G/K hosts: 0.979. Median epoch of peak N(t): 0.01 Gyr ago. Median mean-age of habitable planets: 6.85 Gyr.
+ESS = 6945 of 100000 samples. Median share of N_now from G/K hosts: 0.983. Median epoch of peak N(t): 0.01 Gyr ago. Median mean-age of habitable planets: 6.85 Gyr.
 P(tau_abiogenesis<1 Gyr): prior 0.50 -> posterior 0.42; posterior P(tau_intelligence<5 Gyr) = 0.36.
 
 | parameter | Spearman rho vs log10 N | median log10N (param low 10%) | (param high 10%) | swing (dex) |
 |---|---|---|---|---|
-| tau_stone_tool_intelligence | -0.528 | 0.74 | -3.41 | 4.16 |
-| l_stone_yr | +0.317 | -3.32 | -0.57 | 2.75 |
-| tau_eukaryogenesis | -0.294 | -0.44 | -3.03 | 2.58 |
+| tau_stone_tool_intelligence | -0.528 | 0.71 | -3.43 | 4.14 |
+| l_stone_yr | +0.317 | -3.33 | -0.58 | 2.75 |
+| tau_eukaryogenesis | -0.294 | -0.45 | -3.03 | 2.58 |
 | tau_complex_multicellularity | -0.281 | -0.21 | -2.77 | 2.56 |
-| tau_abiogenesis | -0.282 | -0.67 | -3.15 | 2.49 |
-| tau_oxygenic_photosynthesis_GOE | -0.293 | -0.28 | -2.66 | 2.38 |
-| f_plate_tectonics | +0.228 | -2.62 | -0.51 | 2.11 |
-| f_large_moon | +0.153 | -2.12 | -0.77 | 1.36 |
-| f_jupiter_shield | +0.120 | -2.07 | -1.05 | 1.02 |
-| f_ocean_fecundity | +0.121 | -1.91 | -1.02 | 0.88 |
-| m_recurrence | -0.141 | -0.94 | -1.81 | 0.87 |
-| ne_K | +0.085 | -1.88 | -1.05 | 0.83 |
-| r_ster0_per_gyr | -0.070 | -1.42 | -2.17 | 0.75 |
+| tau_abiogenesis | -0.282 | -0.67 | -3.16 | 2.49 |
+| tau_oxygenic_photosynthesis_GOE | -0.293 | -0.29 | -2.66 | 2.37 |
+| f_plate_tectonics | +0.228 | -2.62 | -0.52 | 2.11 |
+| f_large_moon | +0.153 | -2.13 | -0.78 | 1.35 |
+| f_jupiter_shield | +0.120 | -2.09 | -1.06 | 1.03 |
+| f_ocean_fecundity | +0.120 | -1.91 | -1.02 | 0.89 |
+| m_recurrence | -0.141 | -0.96 | -1.82 | 0.86 |
+| ne_K | +0.086 | -1.88 | -1.05 | 0.83 |
+| r_ster0_per_gyr | -0.070 | -1.43 | -2.17 | 0.74 |
 | f_ghz | +0.088 | -1.84 | -1.21 | 0.63 |
-| f_exomoon_host | +0.041 | -1.56 | -1.00 | 0.56 |
+| f_exomoon_host | +0.041 | -1.57 | -1.00 | 0.57 |

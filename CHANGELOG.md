@@ -2,6 +2,14 @@
 
 ## 2026-11-30
 
+**v9 becomes the headline** (radio-or-better median **72.7**, was 73.5). Literature baseline **1.02e-4** (was 1.03e-4). Stone-age-or-greater median **2.40e4** (was 2.43e4). 10–90% radio-or-better: 0.0726 – 4.05e4; P(<1) 0.223. Paired median shift vs v5: **+0.305 dex**. Details: [`rigor/v9_jwst.md`](rigor/v9_jwst.md). Audit: **PASS**.
+
+The headline/baseline scenarios stay `nathan_headline_ocean_linked_v8` / `baseline_ocean_linked_v8`. The only model change is **m_flares** [MEASURED]: `f_m_flares` high 0.39 → 0.28 (0 of 6 JWST thermal-emission nulls → 0 of 9; binomial 95% upper `1-0.05^(1/9)` rounded to two decimals). Added LTT 1445 A b (Ih et al., arXiv:2611.17300, unreviewed 12 Nov 2026 preprint: no substantial atmosphere), GJ 3929 b (Xue+2025, doi:10.3847/2041-8213/ae2098), and GJ 1132 b (Xue+2024, ApJL 973 L8). Mapping of this hot-planet analogue to HZ planets remains ASSUMED.
+
+Large sample arrays stay out of git (releases). Model by Nathan A. Meeks.
+
+## 2026-11-30 (morning weekly refresh)
+
 Weekly data refresh. **No model inputs changed, so no scenario was re-run and the headline is unchanged** (v8 radio-or-better median 73.5; baseline 1.03e-4; stone-age-or-greater 2.43e4).
 - NASA Exoplanet Archive `pscomppars` re-pulled 30 Nov 2026: 6,473 confirmed planets (was 6,464 at the 9 Nov pull; 6,451 on 2 Nov). `hz_archive.py`, `esi.py` and `superhab.py` re-run; HZ-rocky counts (23 conservative / 37 optimistic), the ESI lists and the superhabitable screen are unchanged (only `hz_counts.json` totals and discovery-method counts moved).
 - SETI: queue empty, no scan this week.

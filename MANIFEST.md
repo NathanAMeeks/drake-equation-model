@@ -24,3 +24,7 @@
 
 ## Updated Nov 9, 2026: v8 headline publish
 `nathan_headline_ocean_linked_v8` / `baseline_ocean_linked_v8` become the headline (radio-or-better median 73.5 / 1.03e-4). New rigor files: `rigor/v8.json`, `rigor/v8_analysis.py`, `rigor/v8_radio.png`, `rigor/v8_scan.md`, `rigor/v8_audit_fixes.md`, `rigor/v7_candidates.md`, plus RIGOR_SUMMARY §11. Sample arrays stay in releases / local only (gitignored). MANIFEST.csv SHA-256 rows for changed files refreshed locally; blob links point at `cdc0fd7c4ad2a40b2a16478a6fab6bfbe071e8f4`.
+
+## Updated Nov 30, 2026: v9 headline publish
+The same v8 headline/baseline scenarios, with `f_m_flares` high 0.39 → 0.28 (0 of 9 JWST thermal-emission nulls). Radio-or-better median 73.5 → 72.7; literature baseline 1.03e-4 → 1.02e-4. New rigor note: `rigor/v9_jwst.md`. Sample arrays stay in releases / local only (gitignored). MANIFEST.csv SHA-256 rows for changed files refreshed locally; blob links for those rows point at `main`.
+
