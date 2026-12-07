@@ -1,11 +1,11 @@
 {
- "total_confirmed_rows": 6473,
- "unique_pl_name": 6473,
+ "total_confirmed_rows": 6476,
+ "unique_pl_name": 6476,
  "insolation_filled_from_L_a": 0,
- "planets_with_Teff_2600_7200_and_insolation": 5806,
- "conservative_HZ_any_size": 185,
+ "planets_with_Teff_2600_7200_and_insolation": 5809,
+ "conservative_HZ_any_size": 186,
  "conservative_HZ_R_lt_1.8": 23,
- "optimistic_HZ_any_size": 279,
+ "optimistic_HZ_any_size": 281,
  "optimistic_HZ_R_lt_1.8": 37,
  "simple_0.36-1.1_S_R_lt_1.8": 25,
  "R_lt_1.8_total": 1527,
@@ -84,10 +84,10 @@
   "Wolf 1061 c",
   "Wolf 1069 b"
  ],
- "transiting_planets_total": 4830,
+ "transiting_planets_total": 4831,
  "discovery_method_counts": {
-  "Transit": 4800,
-  "Radial Velocity": 1204,
+  "Transit": 4801,
+  "Radial Velocity": 1206,
   "Microlensing": 296,
   "Imaging": 99,
   "Transit Timing Variations": 29,
@@ -112,12 +112,12 @@
   "TRAPPIST-1 g"
  ],
  "rocky_radius_from_calculation_count": 18,
- "conservative_HZ_giants": 118,
- "optimistic_HZ_giants": 160,
+ "conservative_HZ_giants": 119,
+ "optimistic_HZ_giants": 161,
  "optimistic_HZ_giants_by_type": {
   "G": 93,
   "K": 36,
-  "F": 25,
+  "F": 26,
   "M": 6
  }
 }

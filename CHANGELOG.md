@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 (weekly refresh)
+
+Weekly data refresh. **No model inputs changed, so no scenario was re-run and the headline is unchanged** (v9 radio-or-better median 72.7; baseline 1.02e-4; stone-age-or-greater 2.40e4).
+- NASA Exoplanet Archive `pscomppars` re-pulled 7 Dec 2026: 6,476 confirmed planets (was 6,473 on 30 Nov). `hz_archive.py`, `esi.py` and `superhab.py` re-run; HZ-rocky counts (23 conservative / 37 optimistic), the ESI lists and the superhabitable screen are unchanged (only `hz_counts.json` totals moved: conservative HZ any size 185 → 186, optimistic 279 → 281, HZ giants 118 → 119 conservative / 160 → 161 optimistic).
+- SETI: queue empty, no scan this week.
+- Literature check (astro-ph/JWST, Gaia, SETI, archaeology, ancient DNA, animal tool use, extinction rates, societal collapse) found nothing applied this week. Noted as candidates only: Gaia DR4 (released 2 Dec 2026; ~9,600 exoplanet candidates, mostly astrometric giants) could later refresh star-fraction and HZ-giant inputs; TOI-1685 b JWST NIRISS transmission null (arXiv:2611.35331) rules out only an H-rich primary atmosphere, so it does not fit the thermal-emission estimand of the `m_flares` bound; SETI Institute ATA anti-solar-point campaign flagged 25 narrowband candidates awaiting re-observation (not detections).
+- README rebuilt with `tools/build_readme.py`; MANIFEST rows for the two changed data files updated. Model by Nathan A. Meeks.
+
 ## 2026-11-30
 
 **v9 becomes the headline** (radio-or-better median **72.7**, was 73.5). Literature baseline **1.02e-4** (was 1.03e-4). Stone-age-or-greater median **2.40e4** (was 2.43e4). 10–90% radio-or-better: 0.0726 – 4.05e4; P(<1) 0.223. Paired median shift vs v5: **+0.305 dex**. Details: [`rigor/v9_jwst.md`](rigor/v9_jwst.md). Audit: **PASS**.
